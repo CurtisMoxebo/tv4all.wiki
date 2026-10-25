@@ -1,6 +1,5 @@
-Run cd C:\Projects\tv4all
-fatal: detected dubious ownership in repository at 'C:/Projects/tv4all'
-'C:/Projects/tv4all' is owned by:
-	WIN-A7DCLHRK004/Administrator (S-1-5-21-1957208209-2162864618-834297502-500)
-but the current user is:
-	NT AUTHORITY/NETWORK SERVICE (S-1-5-20)
+Run git config --global --add safe.directory C:/Projects/tv4all
+From https://github.com/CurtisMoxebo/tv4all
+   6238016..d30a657  main       -> origin/main
+error: unable to unlink old '.github/workflows/ci-cd.yml': Invalid argument
+fatal: Could not reset index file to revision 'origin/main'.
